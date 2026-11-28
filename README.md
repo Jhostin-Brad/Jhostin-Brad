@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hola, soy Jhostin Ortiz 
 
-<!--
-**Jhostin-Brad/Jhostin-Brad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Sistemas** en la **Universidad de la Costa (CUC)** en Barranquilla, Colombia. Apasionado por el desarrollo y el análisis de datos, con enfoque hacia **Data Analytics** y **Data Science**.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Stack Tecnológico y Herramientas
+
+* **Lenguajes:** Python, JavaScript, SQL 
+* **Desarrollo Web y Cloud:** Next.js, React, Git, GitHub Actions (CI/CD), AWS (EC2, S3, VPC, ALB, Auto Scaling)
+* **Datos y Modelado:** Análisis de datos con Python, Programación Orientada a Objetos, Diagramación UML (Draw.io)
+
+---
+
+### Proyectos Destacados
+
+* **[BaqLogistics](https://github.com/Jhostin-Brad/baqlogistics):** Plataforma web en Next.js y TypeScript para gestión logística y monitoreo de arroyos en Barranquilla, con arquitectura cloud en AWS y despliegue continuo automatizado mediante GitHub Actions.
+* **[Mis Tareas Diarias (BPDS)](https://github.com/Jhostin-Brad/BPDS):** Aplicación CRUD desarrollada con Next.js y TypeScript aplicando flujos colaborativos de Git, ramas temáticas y Pull Requests.
+* **TecnoVentas (OOP):** Sistema de gestión de inventario desarrollado en Python aplicando principios de Programación Orientada a Objetos y modelado UML.
+
+---
+
+ Contacto
+
+* **GitHub:** [@Jhostin-Brad](https://github.com/Jhostin-Brad)
+* **Correo:** luzymia0211@gmail.com
+* **Ubicación:** Barranquilla, Colombia
