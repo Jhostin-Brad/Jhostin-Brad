@@ -2,9 +2,13 @@
 
 Estudiante de **Ingeniería de Sistemas** en la **Universidad de la Costa (CUC)** (4) Semestre en Barranquilla, Colombia. Apasionado por el desarrollo y el análisis de datos, con enfoque hacia **Data Analytics** y **Data Science**.
 
-Mis hobbies serian: Ir al gym, jugar en mi Xbox o Pc
+Gustos y Hobbies
+ 
+* **Fitness y entrenamiento:** Entrenamiento de fuerza en gimnasio y acondicionamiento físico.
+* **Aprender nuevos idiomas:** Ingles, Alemán, Portugués, Chino, Japones 
+* **Hardware y redes:** Optimización de redes domésticas de baja latencia y ensamblaje de equipos PC.
+* **Videojuegos:** Juegos competitivos y de estrategia en PC y consola.
 
-Me gustaria aprender varios idiomas: Ingles, Aleman, Japones, Chino, Portugues
 
  Stack Tecnológico y Herramientas
 
