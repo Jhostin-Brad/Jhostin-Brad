@@ -1,7 +1,8 @@
 # Hola, soy Jhostin Ortiz 
 
-Estudiante de **Ingeniería de Sistemas** en la **Universidad de la Costa (CUC)** en Barranquilla, Colombia. Apasionado por el desarrollo y el análisis de datos, con enfoque hacia **Data Analytics** y **Data Science**.
+Estudiante de **Ingeniería de Sistemas** en la **Universidad de la Costa (CUC)** (4) Semestre en Barranquilla, Colombia. Apasionado por el desarrollo y el análisis de datos, con enfoque hacia **Data Analytics** y **Data Science**.
 
+Mis hobbies serian: Ir al gym, jugar en mi Xbox o Pc
 
  Stack Tecnológico y Herramientas
 
@@ -22,5 +23,5 @@ Estudiante de **Ingeniería de Sistemas** en la **Universidad de la Costa (CUC)*
  Contacto
 
 * **GitHub:** [@Jhostin-Brad](https://github.com/Jhostin-Brad)
-* **Correo:** luzymia0211@gmail.com
+* **Correo:** jortiz54@cuc.edu.co
 * **Ubicación:** Barranquilla, Colombia
