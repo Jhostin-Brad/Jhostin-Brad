@@ -4,6 +4,8 @@ Estudiante de **Ingeniería de Sistemas** en la **Universidad de la Costa (CUC)*
 
 Mis hobbies serian: Ir al gym, jugar en mi Xbox o Pc
 
+Me gustaria aprender varios idiomas: Ingles, Aleman, Japones, Chino, Portugues
+
  Stack Tecnológico y Herramientas
 
 * **Lenguajes:** Python, JavaScript, SQL 
